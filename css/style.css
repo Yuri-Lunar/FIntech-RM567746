@@ -1,0 +1,53 @@
+*{
+    font-family: "Open Sans", sans-serif;
+}
+
+:root{
+    --bg-color: #9BBD90;
+    --second-color: #507B43;
+    --total-color: #c79903;
+}
+
+.tomorrow-regular {
+    font-family: "Tomorrow", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.tomorrow-extrabold-italic {
+    font-family: "Tomorrow", sans-serif;
+    font-weight: 800;
+    font-style: italic;
+}
+
+
+body {
+    background-color: var(--bg-color);
+}
+
+#logo {
+    font-family: "Tomorrow", sans-serif;
+    font-weight: 800;
+    font-style: italic;
+    color: #ffe607;
+    text-shadow: 
+        -3px -3px 0 #000,
+         3px -3px 0 #000,
+        -3px 3px 0 #000, 
+         3px 3px 0 #000;
+}
+
+h2 {
+    background-color: #8B4513; 
+    padding: 10px 20px;
+    margin: 20px auto; 
+    max-width: fit-content; 
+    color: #000; 
+    border-radius: 10px; 
+    lin: 2px;
+}
+
+.tb-total {
+    background-color: var(--total-color);
+    font-weight: bold;
+}
