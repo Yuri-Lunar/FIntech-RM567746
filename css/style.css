@@ -38,7 +38,7 @@ body {
 }
 
 h2 {
-    background-color: #8B4513; 
+    background-color: #e7670b; 
     padding: 10px 20px;
     margin: 20px auto; 
     max-width: fit-content; 
@@ -50,4 +50,12 @@ h2 {
 .tb-total {
     background-color: var(--total-color);
     font-weight: bold;
+}
+
+.modal-content{ background-color: var(--bg-color);
+
+}
+
+.modal-header, .modal-footer{
+    background-color: var(--second-color);
 }
